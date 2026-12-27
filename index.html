@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d18">
+<meta name="description" content="MSHL — 轻量的 Minecraft 启动器。官方版本一键下载，选好版本点一下就能开玩。提供 Windows EXE 轻量版与跨平台 JAR 版直接下载。">
+<meta property="og:title" content="MSHL — 下载 Minecraft 启动器">
+<meta property="og:description" content="干净、轻量的 Minecraft 启动器。Windows EXE 与跨平台 JAR 版直接下载，双击即用。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235b4bf0'/%3E%3Cpath d='M24 17l26 15-26 15z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<title>下载 MSHL — 轻量的 Minecraft 启动器</title>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="grid"></span></div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="MSHL 首页">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5 20 12 8 19.5z" fill="currentColor"/></svg></span>
+      <span class="brand-name">MSHL</span>
+      <span class="brand-sub">启动器</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#features">功能</a>
+      <a href="#preview">界面</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="header-right">
+      <span class="version-pill"><i></i>v1.0.2beta 公测版</span>
+      <a class="btn btn-small" href="#download">获取启动器</a>
+      <button class="menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span>现已发布 v1.0.2beta · Windows EXE / 跨平台 JAR</div>
+      <h1>打开 MSHL，<br><span class="grad">直接进入你的世界</span></h1>
+      <p class="lead">一个干净、轻量的 Minecraft 启动器。从官方版本清单挑一个版本，一键下载、一键启动。没有广告，没有多余步骤，界面里只留你真正用得到的东西。</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-large" href="downloads/MSHL-1.0.2beta.exe" download data-track="hero-exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 18.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          <span>下载 Windows EXE 版</span>
+          <span class="btn-size">470.7 KB</span>
+        </a>
+        <a class="btn btn-ghost btn-large" href="#download">其他版本 <span aria-hidden="true">→</span></a>
+      </div>
+
+      <p class="hero-note">免费使用 · EXE 自动扫描本机 Java 17+ · JAR 跨平台 · 一键自更新 · 更新日期 2026-11-18</p>
+
+      <div class="platform-hint" id="platformHint" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9v4m0 4h.01M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        <span>检测到你似乎不是 Windows 系统。EXE 版仅支持 Windows，请下载页面下方的跨平台 <a href="#download">JAR 版</a>。</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="MSHL 启动器界面预览">
+      <div class="halo"></div>
+      <div class="window">
+        <div class="window-bar">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="window-title">MSHL · 主页</span>
+          <span class="window-tag">v1.0.2beta</span>
+        </div>
+        <img src="assets/screen-dark.png" alt="MSHL 启动器深色主题主页，左侧为主页、游戏、下载、设置导航，右侧为欢迎横幅与启动游戏按钮，整幅壁纸铺底" width="980" height="640">
+      </div>
+      <div class="float-chip chip-a"><span class="chip-icon">✓</span><span>自动找 Java<br><small>无需手动配置路径</small></span></div>
+      <div class="float-chip chip-b"><span class="chip-icon chip-icon-alt">↓</span><span>官方版本清单<br><small>正式版 / 快照版</small></span></div>
+    </div>
+  </section>
+
+  <!-- STAT STRIP -->
+  <section class="strip" aria-label="产品要点">
+    <div class="wrap strip-inner">
+      <div><strong>免安装</strong><span>单个 EXE 双击即用</span></div>
+      <div><strong>零配置</strong><span>自动扫描本机 Java 17+</span></div>
+      <div><strong>镜像加速</strong><span>BMCLAPI 镜像，失败回退官方</span></div>
+      <div><strong>双主题</strong><span>深色 / 浅色随时切换</span></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section wrap" id="features">
+    <div class="section-head">
+      <span class="kicker">为什么选 MSHL</span>
+      <h2>该有的都有，<br>不该有的一个都不塞</h2>
+      <p>用纯 JDK 写成的桌面启动器，专注把「下载版本 → 启动游戏」这件事做好。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card reveal">
+        <span class="feature-icon f-purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5z" fill="currentColor"/></svg></span>
+        <h3>一键启动</h3>
+        <p>自动拼好启动参数、解压原生库，选好版本点「启动游戏」就够了；主页整块留给壁纸，版本与运行状态在「游戏」页一目了然。</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon f-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span>
+        <h3>官方版本清单</h3>
+        <p>直接读取 Mojang 官方版本清单，正式版、快照版都能搜索；下载默认走 BMCLAPI 镜像加速，失败自动回退官方源。</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon f-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 18.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+        <h3>版本与模组下载</h3>
+        <p>客户端、依赖库、资源文件逐个下载并做 SHA1 校验；版本详情可一键安装 Forge / Fabric / NeoForge / Quilt，也能搜索 Modrinth 模组放进 .minecraft/mods。</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon f-orange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span>
+        <h3>离线模式</h3>
+        <p>填一个用户名就能进游戏，不需要登录微软账号；单人游戏和允许离线的服务器直接可用。</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon f-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 0v18" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
+        <h3>明暗双主题</h3>
+        <p>深色、浅色一键切换，全界面颜色统一走主题表，切换后不会留下突兀的原生控件色块。</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon f-cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H4z" stroke="currentColor" stroke-width="2" fill="none"/><path d="m6 15 3.5-3.5 2.5 2.5 3-3L19 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+        <h3>都由你定</h3>
+        <p>内存分配、游戏目录、Java 路径随意调整；主页背景可以换成纯色，也可以换成自己的图片。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PREVIEW -->
+  <section class="section preview-section" id="preview">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="kicker">界面一览</span>
+        <h2>清爽，是第一优先级</h2>
+        <p>四个页面：主页、游戏、下载、设置。切换下面的主题看看实际效果。</p>
+      </div>
+
+      <div class="preview-shell reveal">
+        <div class="preview-toolbar">
+          <div class="theme-switch" role="tablist" aria-label="主题预览">
+            <button class="theme-btn is-active" type="button" role="tab" aria-selected="true" data-theme="dark">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="currentColor"/></svg>深色
+            </button>
+            <button class="theme-btn" type="button" role="tab" aria-selected="false" data-theme="light">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>浅色
+            </button>
+          </div>
+          <span class="preview-hint">实际界面截图 · 980 × 640</span>
+        </div>
+        <div class="preview-stage">
+          <img class="preview-img is-active" src="assets/screen-dark.png" data-theme-img="dark" alt="MSHL 深色主题主页截图" width="980" height="640" loading="lazy">
+          <img class="preview-img" src="assets/screen-light.png" data-theme-img="light" alt="MSHL 浅色主题主页截图" width="980" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="section wrap" id="download">
+    <div class="section-head center">
+      <span class="kicker">直接下载</span>
+      <h2>选一个，点一下就下载</h2>
+      <p>文件就放在本站，点击按钮直接开始下载，不跳转、不注册、不等待。</p>
+    </div>
+
+    <div class="download-grid">
+      <article class="download-card primary-card reveal" id="exe">
+        <div class="ribbon">推荐</div>
+        <div class="dl-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M14 3v5h5M10 13h6m-6 3h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
+        </div>
+        <h3>Windows EXE 轻量版</h3>
+        <p class="dl-desc">单个 exe 就是完整的启动器，双击即用。启动时自动扫描本机 Java（JAVA_HOME / PATH / 注册表）；<strong>没装 Java 会自动打开下载页面</strong>，装好后重新双击即可。</p>
+        <ul class="dl-specs">
+          <li><span>适用系统</span>Windows 10 / 11 · 32 / 64 位</li>
+          <li><span>运行环境</span>Java 17+（自动检测，无需配置）</li>
+          <li><span>文件</span>MSHL-1.0.2beta.exe</li>
+          <li><span>大小</span><span data-size-for="MSHL-1.0.2beta.exe">470.7 KB（482,016 字节）</span></li>
+        </ul>
+        <a class="btn btn-primary btn-block" href="downloads/MSHL-1.0.2beta.exe" download data-track="card-exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 18.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          下载 EXE
+        </a>
+      </article>
+
+      <article class="download-card reveal" id="jar">
+        <div class="dl-icon dl-icon-plain">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="m8 10 2.5 2L8 14m4 0h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </div>
+        <h3>通用 JAR 版</h3>
+        <p class="dl-desc">跨平台单文件，Windows / macOS / Linux 都能用。需已安装 Java 17+，在命令行运行 <code>java -jar MSHL-1.0.2beta.jar</code>。</p>
+        <ul class="dl-specs">
+          <li><span>适用系统</span>Windows / macOS / Linux</li>
+          <li><span>运行环境</span>Java 17+</li>
+          <li><span>文件</span>MSHL-1.0.2beta.jar</li>
+          <li><span>大小</span><span data-size-for="MSHL-1.0.2beta.jar">419.2 KB（429,280 字节）</span></li>
+        </ul>
+        <a class="btn btn-ghost btn-block" href="downloads/MSHL-1.0.2beta.jar" download data-track="card-jar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 18.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          下载 JAR
+        </a>
+      </article>
+    </div>
+
+    <div class="checksums reveal">
+      <div class="checksum-head">
+        <div>
+          <h3>文件校验</h3>
+          <p>下载完不放心？用 SHA-256 核对一下，确保文件完整、未被替换。</p>
+        </div>
+        <a class="text-link" href="downloads/SHA256SUMS.txt" download>下载 SHA256SUMS.txt <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hash-row">
+        <span class="hash-label">Windows EXE</span>
+        <code class="hash-value" id="hashExe">1886efd41c4ac5734094dffdf0e6309c10393a3f01dccae5f6b10493a7be9c49</code>
+        <button class="copy-btn" type="button" data-copy="hashExe" aria-label="复制 Windows EXE 的 SHA-256">复制</button>
+      </div>
+      <div class="hash-row">
+        <span class="hash-label">JAR</span>
+        <code class="hash-value" id="hashJar">893b7405bc536f5d38032835ec6f95e3a4c541d9e5ef61b75091eff2a2f92ed9</code>
+        <button class="copy-btn" type="button" data-copy="hashJar" aria-label="复制 JAR 的 SHA-256">复制</button>
+      </div>
+      <p class="hash-tip">Windows PowerShell 里可执行 <code>Get-FileHash .\MSHL-1.0.2beta.exe -Algorithm SHA256</code> 比对；macOS / Linux 可用 <code>shasum -a 256 MSHL-1.0.2beta.jar</code>。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section guide-section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="kicker">三步开玩</span>
+        <h2>从下载到进游戏</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-num">01</span><h3>下载并打开</h3><p>把 EXE 单独放进一个文件夹双击，它会自动找系统 Java；macOS / Linux 下载 JAR 版，用 <code>java -jar MSHL-1.0.2beta.jar</code> 启动。</p></div>
+        <div class="step reveal"><span class="step-num">02</span><h3>装一个游戏版本</h3><p>打开「下载」页，搜索或直接选中版本点下载；点开版本详情可一键安装 Forge / Fabric 等加载器，切到「模组」还能搜索 Modrinth 模组。首次需要联网。</p></div>
+        <div class="step reveal"><span class="step-num">03</span><h3>启动游戏</h3><p>回到「游戏」或主页，填用户名、调好内存，点「启动游戏」即可。</p></div>
+      </div>
+      <p class="guide-note">提示：启动器本体需要 Java 17+（EXE 会自动扫描，没找到则打开 Java 下载页面）。<strong>Minecraft 游戏本体</strong>也需要匹配版本的 Java，若启动失败，请在「设置 → Java 路径」里指定本机 javaw.exe（新版游戏通常需要 Java 17 / 21）。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section wrap" id="faq">
+    <div class="section-head center">
+      <span class="kicker">常见问题</span>
+      <h2>下载前，先看这几条</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Windows 提示「Windows 已保护你的电脑」或「未知发布者」，安全吗？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>当前 v1.0.2beta 未购买代码签名证书，未签名的 exe 首次运行时会触发 SmartScreen 提示。可以点「更多信息 → 仍要运行」。建议先按上面的 SHA-256 校验文件，确认与本页一致后再运行。</p>
+      </details>
+      <details class="faq-item">
+        <summary>双击 EXE 后弹出提示并自动打开了网页？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>说明 EXE 没在本机找到 Java 17 或更高版本，于是按设计自动打开了 Java 下载页面。安装 Java 17+ 后重新双击即可。若已经装过 Java 却仍提示，请确认安装时勾选了「添加到 PATH」，或设置 JAVA_HOME 指向 JDK 目录；EXE 会依次扫描 JAVA_HOME、PATH 和注册表。</p>
+      </details>
+      <details class="faq-item">
+        <summary>启动器怎么更新？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>在「设置」页点「检查更新」，启动器会访问官网核对最新版本；发现新版本后自动下载并校验，然后用一个临时脚本替换自身、重启完成更新（Windows 下不能直接覆盖正在运行的 exe）。JAR 版请自行下载新文件替换。</p>
+      </details>
+      <details class="faq-item">
+        <summary>EXE 版和 JAR 版有什么区别？需要另外装 Java 吗？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p><strong>EXE 轻量版</strong>（470.7 KB）适合 Windows，双击即可，启动时自动扫描 JAVA_HOME / PATH / 注册表里的 Java 17+。<strong>JAR 版</strong>（419.2 KB）跨平台，Windows / macOS / Linux 通用，用 <code>java -jar MSHL-1.0.2beta.jar</code> 运行。两者都需要 Java 17+ 来运行启动器本体；<strong>启动 Minecraft 游戏本体</strong>时还需要匹配版本的 Java（新版游戏一般为 Java 17 / 21），可在「设置 → Java 路径」中指定 javaw.exe 的完整路径。</p>
+      </details>
+      <details class="faq-item">
+        <summary>需要联网吗？支持正版账号登录吗？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>首次下载游戏版本、拉取官方版本清单需要联网；已下载好的版本之后可以离线打开启动器。当前 v1.0.2beta 为<strong>离线模式</strong>，填用户名即可进入游戏，暂不支持微软账号登录，因此也无法进入要求正版验证的服务器。</p>
+      </details>
+      <details class="faq-item">
+        <summary>macOS / Linux 能用吗？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>可以下载通用 JAR 版，在装有 Java 17+ 的环境下运行，界面是跨平台的 Java Swing。不过目前主要围绕 Windows 做了打包与测试，其他平台上若遇到路径或原生库问题，欢迎反馈。</p>
+      </details>
+      <details class="faq-item">
+        <summary>游戏文件放在哪？会改动系统吗？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>默认放在启动器同目录下的 .minecraft 文件夹，也可以在「设置 → 游戏目录」里改。启动器不写注册表、不装后台服务，删掉文件夹即可完全移除；配置和主题保存在 .minecraft/launcher.properties。</p>
+      </details>
+      <details class="faq-item">
+        <summary>这是官方启动器吗？<span class="faq-plus" aria-hidden="true"></span></summary>
+        <p>不是。MSHL 是第三方非官方工具，与 Mojang Studios、Microsoft 没有任何关联或背书。使用 Minecraft 游戏本体请遵守其适用的条款，并持有合法的游戏副本。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bottom-cta wrap reveal">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <h2>准备好了？<br>点一下，就出发。</h2>
+    <p>Windows EXE 470.7 KB · 跨平台 JAR 419.2 KB · 免费</p>
+    <a class="btn btn-primary btn-large" href="downloads/MSHL-1.0.2beta.exe" download data-track="bottom-exe">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 18.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      下载 MSHL v1.0.2beta
+    </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5 20 12 8 19.5z" fill="currentColor"/></svg></span><span class="brand-name">MSHL</span></a>
+      <p>一个轻量的 Minecraft 启动器。<br>纯 JDK 实现 · 离线模式 · 免费使用</p>
+    </div>
+    <div class="footer-links">
+      <a href="#features">功能</a><a href="#preview">界面</a><a href="#download">下载</a><a href="#faq">常见问题</a>
+      <a href="downloads/SHA256SUMS.txt" download>文件校验</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 MSHL · 保留所有权利</span>
+    <span>非官方第三方工具，与 Mojang Studios / Microsoft 无关联。Minecraft 为 Mojang Studios 的商标。</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
